@@ -1,5 +1,5 @@
 # A professional data classification script using the Scikit-Learn library.
-from sklearn.datasets import load_iris00
+from sklearn.datasets import load_iris
 from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
